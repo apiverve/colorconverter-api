@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/colorconverter?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [hex] (required) - The color in hexadecimal format (e.g., FF0000). Make sure you ommit the #
+/// * [hex] (required) - The color in hexadecimal format (e.g., FF0000). A leading # or 0x is accepted, and 8-digit hex with alpha (FF000080) returns the alpha separately
 class ColorconverterClient {
   final String apiKey;
   final String baseUrl;
