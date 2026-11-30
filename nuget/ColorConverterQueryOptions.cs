@@ -11,7 +11,7 @@ namespace APIVerve.API.ColorConverter
     public class ColorConverterQueryOptions
     {
         /// <summary>
-        /// The color in hexadecimal format (e.g., FF0000). Make sure you ommit the #
+        /// The color in hexadecimal format (e.g., FF0000). A leading # or 0x is accepted, and 8-digit hex with alpha (FF000080) returns the alpha separately
         /// </summary>
         [JsonProperty("hex")]
         public string Hex { get; set; }
